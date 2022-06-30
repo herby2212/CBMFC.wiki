@@ -37,5 +37,5 @@ This page lists all variables available in CBMFC.
 * `[cbmfc-party-creator-name]` - the name of the party creator the player is in
 * `[cbmfc-party-creator-displayname]` - the displayname of the party creator the player is in
 
-## Friends
+### Friends
 * `[cbmfc-friends]` - amount of friends the player has
