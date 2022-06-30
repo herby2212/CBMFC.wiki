@@ -17,6 +17,7 @@ This page lists the commands available in CBMFC and their functions.
 ### msg | reply
 * `/msg <player> <message>` - send private messages over the complete Network
   * The message parts can be seperated by spaces after the player name
+  * Alias: `/message <player> <message>`, `/w <player> <message>`
 * `/reply <message>` - reply to the last received private message
   * Alias: `/r <message>`
 
